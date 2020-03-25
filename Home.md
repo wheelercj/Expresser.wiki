@@ -14,4 +14,4 @@ PEMDAS is a helpful guide for learning the order of operations, but is not preci
 8. Equality and Inequality
 9. Assignment
 
-*Unlike the other operators, the exponent operator's precedence with itself is right to left, e.g. 2^3^4 = 2^(3^4). 
+*Unlike the other operators, the exponent operator's precedence with itself is from right to left, e.g. 2^3^4 = 2^(3^4). 
